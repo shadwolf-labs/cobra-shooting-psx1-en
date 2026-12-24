@@ -1,0 +1,117 @@
+# MAINP.EXE story messages. One per line: #number text. {..} = the game's own codes, same order as the Japanese
+# (V file.channel voice, W wait, P new page, F next voice allowed, END). | = new line, ^ = extra new page, <n> = n blank pixels.
+#0 {V1.7}In the New York{W12} Museum of Ancient Art, on the top floor,{W12} sleeps a 500-carat Egyptian treasure:{W16} the Tear of the Nile.{W32}^Just the sort of news you'd like,{W18} Mister Cobra.{W16}{END}
+#1 {V2.b}The Tear of the Nile, huh...{W16}|Now that's a nice tip.{W12}{P}It was worth coming here,{W6} Miss Madow.{W16}{END}
+#2 {V1.8}{W4}One more thing.{W22}|The price the Guild put on your head has shot up.{W28}|It's three million dollars now.{W24}{END}
+#3 {V4.7}{W8}Heh...{W4} I'm honored.{W24}{END}
+#4 {V5.3}{W4}Who's there?!{END}
+#5 {V5.4}{W4}Santa Claus.{W8}{END}
+#6 {V3.8}Let's fall back for now.{W8}|Doctor, follow me.{W8}{END}
+#7 {V4.8}Doctor!|Hurry, jump aboard!{W16}{END}
+#8 {V4.9}It's no good!{W16}|We'll have to jump!{W32}{END}
+#9 {V3.9}{W8}Looks like the Count deals in drugs, too...{W16}{END}
+#10 {V2.c}Hm?{W34}|Well, well, the good stuff.{W20}|Damn that Count!!{W16}{END}
+#11 {V5.5}{W8}There it is!{W16}{END}
+#12 {V5.6}{W12}Let's go for a drive, Utopia.{W16}{END}
+#13 {V4.a}That explosion just now...{W8} Was that you?{W10}{END}
+#14 {V3.a}The Count is a member of the Guild.{W10}|We're getting out of here.{END}
+#15 {V2.d}You saved me, boss!{W20}|I owe you my life!{W20}|They were just about to turn me into soup.{W16}{END}
+#16 {V5.7}{W12}Soup?{W16}{END}
+#17 {V1.9}You don't know, boss?{W20} The Bagworm race melts animals down into a liquid.{W40}|And that liquid is the drug.{W24}{END}
+#18 {V3.b}That dirty Golden Dog!{W8}|Putting me through this!!{W16}|I'll get you for it!{W8}{END}
+#19 {V1.a}{W8}The drug the Bagworms make is very pure.{W36} The very finest comes from humans.{W40}^Now you know our secret.{W24}|I can't let you live...{W16}|Cobra!!{W24}{END}
+#20 {V2.e}That's far enough, Cobra.{W28}|The living legend dies today.{W32}{END}
+#21 {V5.8}Lady,{W6} can you hear me?{W8}{END}
+#22 {V4.b}Cobra!{W10} You're...{W16}{END}
+#23 {V4.c}{W8}Bring us alongside that dimension sub ahead!{W16}{END}
+#24 {W6}So they fled into normal space...{W16}|Lady, calculate their position.{W16}|We're going under, too.{W16}|Right inside their belly...{W16}{END}
+#25 Cobra! I can't keep us under!|We're being sucked into dimensional space!{END}
+#26 {V3.c}{W6}Uwoooooh...!{W40}{END}
+#27 {V5.9}Cobra...{END}
+#28 {V5.a}Are you hurt, Utopia?{W6}{END}
+#29 {V4.d}{W8}Come on,{W6} let's get away from here.{W8}{END}
+#30 {V3.d}No,{W8} it isn't over yet.{W8}|Stay right here.{W16}|I'll come back for you.{W8}{END}
+#31 {V3.e}It's over...{W16}|My nightmare is...{W16}{END}
+#32 {V4.e}{W4}This is the secret of the creation of the universe?{W24}{END}
+#33 {V1.b}{W6}Inside it is a nebula that hasn't been born yet.{W38} Hundreds of billions of stars are alive in there...{W24}^This is the Cosmic Egg.{W24}{END}
+#34 {V3.f}But why would the Guild want a thing like this?{W16}{END}
+#35 {V1.c}It's meant{W16} to be opened in the dark of starless space.{W38} If it were released here inside the galaxy...{W6} the whole galaxy would...{W20}{END}
+#36 {V4.f}{W8}...be blown away in one shot, huh.{W16}{END}
+#37 {V1.d}{W8}Count,{W16} I hear you have the Cosmic Egg.{W32}{P}!?{W9}|You... Cobra?{W8}|......{W24}{P}No matter.{W8}|Hand over the Cosmic Egg.{W24}{END}
+#38 {V5.b}{W6}And if I say no?{W16}{END}
+#39 {V1.e}{W8}Heh...{W12} I will destroy you all, ship and everything.{W26}|I can pick up the Cosmic Egg afterwards.{W32}{P}Surrender quietly.{W20}|You have no way out.{W32}{END}
+#40 {V2.f}{W8}We're in a real tight spot...{W28}|But there's one way left.{W16}{END}
+#41 {V8.1}{W4}I've been looking for you, Cobra.{W16}{END}
+#42 {V9.1}Hammerbolt Joe!!{W8}{END}
+#43 {V9.2}{W8}Die!!{W16}{END}
+#44 {V7.4}Did I keep you waiting, cutie?{W16}|Your big friend here is going to get you out of there.{W16}{END}
+#45 {V8.4}Hm?!{W16} I can go up here.{W16}{END}
+#46 Go up?|  O Yes|  X No{END}
+#47 Utopia!!{END}
+#48 Are you looking for someone?{END}
+#49 No, never mind.|They don't seem to be here.{END}
+#50 What's the hurry?|We haven't met in so long...{W16}{P}Cobra.{END}
+#51 Crystal Boy!{END}
+#52 Name: Cobra|Features: Psychogun in his left arm|Reward: $100,000{END}
+#61 {V6.3}Hm?{W12} There's a notice on the wall.{W32}|"God is always watching you."{W28}{F}{P}{V8.2}If I'm always being watched, I'll get shy.{W20}{END}
+#62 {V7.2}"Fortunes changed{W8} by Miss Madow," huh.{W24}{F}|{V7.3}So fortune-telling is her cover.{W24}|Maybe she can change mine, too.{W20}{END}
+#63 Title:|  "Feast of the Angels"{END}
+#64 Title:|  "Time and the Things in It"{END}
+#65 Title:|  "My Feelings,|    Seen from the Sky"{END}
+#66 Title:|  "Supper"{END}
+#67 Title:|  "The 16 Carved Bells"{END}
+#68 Title:|  "Waterless Red"{END}
+#69 Title:|  "You Never Came"{END}
+#70 Title:|  "Gather the Lines|    and Send Them to the Moon"{END}
+#71 Welcome to the|New York Museum of Art{END}
+#72 AUTHORIZED PERSONNEL ONLY{END}
+#73 "The top floor, where the Tear of the Nile is kept, is under G0 security."{W16}{P}"The top floor is closed to unauthorized persons."{END}
+#74 {V9.3}What are these numbers?{W16}|"0 - 6 - 8"{END}
+#75 "The day after tomorrow the museum is open mornings only, as the Tear of the Nile is being moved."{END}
+#76 "Work to enlarge the heliport is due to start next week."{W16}{P}"We apologize in advance for any noise."{END}
+#77 "To use this, please contact the security office. They will release the lock."{W16}{P}"In an emergency the lock is released for evacuation."{END}
+#78 "Grade 0 Security"|  Tear of the Nile{END}
+#79 {V7.5}Laboratory floor.{W24}|So this building doubles as a research lab.{W24}{END}
+#80 {V7.a}This research ship is very big.{W24}|I'll show you around.{W16}{END}
+#81 {V7.b}The enemy's already aboard.{W18}|There's as good as no way out.{W16}{F}|{V8.8}Doctor, follow me.{W16}{END}
+#82 {V9.5}{W8}All right.{W18}{END}
+#83 "Always report before you leave the camp."{W16}{P}"Beware of Metal Eaters above all."{END}
+#84 "The outside temperature is changing sharply. Do not forget to wear your thermo suit."{END}
+#85 "At the first signs of Martian sunstroke, go to the ship's medical room at once."{END}
+#86 More numbers...|"Y  5 - 7 - 3"{END}
+#87 More numbers...|"Z  9 - 2 - 8"{END}
+#88 More numbers...|"X  7 - 6 - 5"{END}
+#89 "This forest wants nothing,|and so it needs no one."{W16}{P}"Come near, and you will only be dragged into endless hell."{W16}{P}"The wise do not come near."{W16}{P}"Do not come near."{END}
+#90 Something smells fishy.|Tell a man to keep out, and it's only human to want in.{END}
+#91 "R - Y - B - Y - Y"|What's this?{END}
+#92 <60>O - O|<63>I<16>I|<40>O - O<11>O - O{END}
+#93 <40>O - O<11>O - O|<63>I<16>I|<60>O - O{END}
+#94 "Join the same colors|that have been parted."{END}
+#95 It's locked.{END}
+#96 The key doesn't fit.{END}
+#97 {V6.4}Security's tight, all right.{W26}|Well,{W12} let's try out my homemade Bible.{W32}{P}Seek, and the way shall be opened.{W24}{END}
+#98 {V9.4}{W8}A water tank.{W24}{F}|{V8.6}The pipe should lead up to the roof.{W20}{END}
+#99 {V7.6}There should be a helicopter up on the roof.{W16}{END}
+#100 {V7.7}Looks like borrowing it is our only way out.{W16}{END}
+#101 {V6.5}Wait a minute.{W20}|I'm grateful to you for saving me back there.{W8}|...But who are you?{W16}{END}
+#102 {V7.8}Me?{W24}|I'm just a petty thief.{W16}{END}
+#103 {V6.6}A petty thief?!{W16}|Just what did you steal...{W32}|You don't mean...!{W16}{END}
+#104 {V7.9}Listen, Cobra.{W16}|If you jump, you can float upward.{W20}{F}{P}{V8.7}But the waterways are a maze.{W12}|Be careful.{W20}{END}
+#105 {V6.7}{W8}"Join the same colors that have been parted," huh.{W40}|Looks like I've come somewhere I shouldn't have.{W20}{P}Unless I solve this trap, I'll never get out of this forest.{W24}{END}
+#106 {V8.b}{W12}Who'd have thought there were ruins out here...{W24}{END}
+#107 {V6.8}Damn!{W16}|So this was a Guild hideout!{W24}|And the deep forest kept everyone away from it.{W24}{END}
+#108 {V7.c}Doctor!{W12} We're jumping out from here!{W16}{END}
+#109 {V6.9}Even a mine cart. This is some operation.{W24}|I smell something fishy.{W12}|Let's go and see.{W16}{END}
+#110 {V5.8}Lady,{W16} can you hear me?{W16}{END}
+#111 {V8.c}{W8}Cobra!{W12} You're...{W16}{END}
+#112 {V8.d}{W8}What's going on?{W12} Where am I?!{W16}{END}
+#113 {V6.a}Golden Dog took Dr. Utopia and headed for dark space.{W24}{P}While you were recovering, the ducks rebuilt the Turtle's engine for us.{W20}{P}We're in dark space now, going after Golden Dog.{W24}{END}
+#114 {V7.d}The Doctor...{W24}|What are they up to in a place like this?{W16}{F}{P}{V8.e}Bring us alongside that dimension sub ahead!{W16}{END}
+#115 {V7.e}{W8}Crystal Boy...{W16}|It's time you and I settled this!!{W16}{END}
+#116 {V6.b}{W8}Just dress up as a priest and you can walk right in.{W24}|I'll be punished for this.{W16}{END}
+#117 {V6.c}{W8}Damn it!{W20} That whale...{W8}|Dropping me off in a place like this.{W24}|My stop's a long way ahead yet.{W24}{END}
+#118 {V6.d}Uh-oh!{W20} Did I do something wrong?{W24}|Oh well, better clear out fast.{W24}{END}
+#119 {V6.e}These guys...{W16} they're from the Guild.{W32}|So that alarm just now was their doing.{W20}{P}Does that mean they've taken over the building?{W32}|This is getting messy.{W20}{END}
+#120 {V8.f}{W8}Are you looking for someone?{W24}{END}
+#121 {V6.f}No, never mind.{W8}|It's noth...!{W16} That voice!{W16}|Crystal Boy!!!{W16}{END}
+#122 {V7.f}We haven't met in so long.{W16}|There's no need to hurry.{W16}{END}

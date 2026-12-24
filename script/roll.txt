@@ -1,0 +1,60 @@
+# staff roll movie: line top, bottom, left, right in the roll (tools/rollgeom.py), align, English
+189	207	153	247	c	Buichi Terasawa
+239	257	149	247	c	Masahiro Morikawa
+290	308	150	246	c	Takayuki Nakano
+342	360	149	248	c	Shunichi Okusa
+393	411	150	248	c	Hironori Ikuji
+445	463	150	248	c	Toshihiro Morioka
+470	487	149	248	c	Hiroshi Takekawa
+494	513	149	248	c	Katsuya Torihama
+613	631	160	238	c	Satoshi Kumada
+636	655	149	248	c	Tatsuya Hocho
+660	678	150	248	c	Tatsuya Taura
+685	703	150	248	c	Naoyuki Takada
+707	725	149	249	c	Takeshi Ikegami
+730	748	149	249	c	Akihiko Kimura
+753	771	151	248	c	Norihiro Hayasaka
+798	816	149	249	c	Hiroshi Kasagawa
+821	839	150	249	c	Fumihiko Ozawa
+844	862	149	249	c	Tetsuya Iida
+869	887	150	248	c	Mutsumi Nakamura
+948	966	131	268	c	Payazo FX Jr
+971	989	142	258	c	Kamekichi Ninmari
+994	1012	150	249	c	Memory Hayashi
+1046	1064	149	249	c	Toshihiko Kodama
+1070	1088	156	243	c	Hoya 2001
+1094	1111	161	238	c	Sabekan
+1115	1133	119	280	c	Kanataro (Invincible)
+1181	1199	150	249	c	Fumito Tamayama
+1208	1217	182	277	r	(Studio Cliche)
+1227	1245	149	250	c	Shigenori Mashiko
+1252	1261	182	277	r	(Studio Cliche)
+1386	1394	146	171	l	Cobra
+1405	1423	149	250	c	Yusaku Yara
+1434	1442	146	194	l	Utopia
+1452	1470	149	251	c	Hiromi Tsuru
+1492	1501	146	238	l	Count Cliff Bold
+1507	1516	147	215	l	Golden Dog
+1529	1547	149	251	c	Kaneto Shiozawa
+1571	1580	146	225	l	Crystal Boy
+1586	1595	146	249	l	Hammerbolt Joe
+1611	1629	147	249	c	Koji Totani
+1641	1650	146	204	l	Red Bone
+1661	1679	150	252	c	Masaharu Sato
+1692	1701	146	238	l	Newscaster
+1710	1729	149	251	c	Junko Hagimori
+1750	1759	149	173	l	Duck
+1766	1775	149	208	l	Helicopter Pilot
+1789	1808	149	251	c	Hiroshi Kamiya
+1822	1830	149	173	l	Lady
+1842	1860	149	252	c	Toshiko Fujita
+1876	1884	150	200	l	Miss Madow
+1895	1914	149	252	c	Chiharu Kataishi
+1984	2003	149	252	c	Hidehiko Enomoto
+2008	2018	182	274	r	(Muse Staff)
+2032	2050	149	251	c	Yoichi Sogi
+2056	2074	130	271	c	Insect X Master
+2079	2097	193	208	c	Kage
+2103	2121	149	252	c	Masahiko Sekiguchi
+2128	2146	124	278	c	Eigaal Co., Ltd.
+2156	2175	88	316	c	Aoni Production Co., Ltd.

@@ -1,0 +1,79 @@
+# Movie subtitles: [MOVIE], then start-end (seconds) TAB text.  | = new line   @x,y,w,h = own box (covers burned-in text)
+[A1A]
+7-12.3	Witnesses say the attackers appear to be|a branch of the Pirate Guild,
+12.3-17.4	a crime syndicate operating|on a galactic scale.
+18.4-22.1	That's odd. They didn't even glance|at the valuables.
+22.3-26.4	All they stole was a single Fossil Worm...
+26.9-30	Why would the Guild want a fossil?
+30.3-32	Beats me.
+32.9-34.8	Dr. Utopia, was it?
+35.3-37.8	Maybe we'll learn something|if we meet her.
+40.8-56.3	@48,28,232,180 Mars.|This barren red planet is now|home to people, too.|Yet in its endless, untamed lands|the mysteries of space live on.| |Dr. Utopia Moore.|Her team of archaeologists is about|to open the door to those mysteries...
+59.6-63.3	Come, Cobra. Say hello to|one of life's great elders.
+64.1-66.2	The shell has growth rings.
+66.7-72.4	By their size and number, we can tell|how many years this Fossil Worm has lived.
+74-79.2	So why is the Pirate Guild interested|in an overgrown snail like that?
+80.6-84.3	It's a secret government study.|I can't tell you.
+[A2A]
+4.4-8.3	Yes. The patterns carved into|the Fossil Worm's shell...
+8.6-11.4	They're ancient Martian writing.
+15.6-21.8	Fossil Worms live for three billion years.|All that time, whatever happens in space,
+22-26.7	they carve it into their own bodies,|as if they were keeping a diary.
+27.4-31.3	You see? They're living history books.
+33.8-36.4	The whole history of the universe is here.
+36.8-43.6	And the oldest part of that history|is the secret of how the universe was born.
+44.5-48.2	It reveals the secret of the power|that created the galaxy.
+49.7-54.2	Immense energy. The secret of a power|that only God possesses.
+55-58.4	What? So that's what they're after?
+[A3A]
+7.8-9.6	What's that?
+9.8-12.9	The castle of the lord who rules|this whole area.
+13.1-16.2	He's fighting Golden Dog on this planet,|all alone.
+16.8-18.5	I'm sure he'll help us.
+18.7-22.8	A lord, huh?|I have my doubts about trusting him,
+23-25.5	but it beats drying up in the desert.
+[A4A]
+5.4-7.5	The secret of the universe's creation...
+7.7-11.5	Have you obtained the power|that made the galaxy?
+12.3-15	No. If I could have a little more time...
+15.1-19.6	There is no time.|The Guild needs it immediately.
+19.8-23.5	Make haste, Count.|Mistakes will not be forgiven.
+23.8-24.8	Yes, sir!
+26.8-28.8	Headquarters is losing patience.
+29.3-34.5	Better find that secret soon|and hand it over to the Commander.
+35.3-37.3	Is that a warning, Boy?
+37.5-42.7	You're nothing but a Guild killer|I hired.
+45.3-49.3	That's right.|I'm only a lone-wolf killer.
+49.8-53	Pay me, and I'll kill anyone.
+[A56A]
+0.6-2	Who are you?
+2.1-5.3	Me? I'm Joe Gillian.
+5.8-7.8	You were looking for that woman, right?
+8-11.6	I want to join you. That's why I came.
+13.7-17.6	You're an amusing one. I like you.
+18.2-20.6	Take him to the fortress.
+37.4-43.4	You saved me, boss!|I owe you my life!
+44.9-46.8	That's far enough, Cobra.
+47.4-50.4	The living legend dies today.
+57.2-60.1	A Time Bullet.
+60.4-66.2	It slows time around whoever it hits|to a thousandth of its speed.
+67.1-69.8	You're a living statue now.
+72.8-78	Now then, I'll have|the Fossil Worm's data.
+93.6-94.8	Lady!
+96.7-98.9	Cobra! You're...
+100.2-103.2	What's going on? Where am I?!
+104.1-107.9	Golden Dog took Dr. Utopia|and headed for dark space.
+108.2-112.7	While you were recovering, the ducks|rebuilt the Turtle's engine for us.
+113-116.6	We're in dark space now,|going after Golden Dog.
+118.4-120	The Doctor...
+120.1-122.8	What are they up to in a place like this?
+124.1-126.5	Lady, calculate their position.
+126.7-130	We're surfacing too. Right inside their belly.
+[A7A]
+3.9-6.5	How do we set this egg free?
+7-10	If we do that, we'll be...
+10.5-12.8	The handle at the very top.
+13.6-16	Turn it to the left...
+[A8A]
+12.2-14.9	That explosion just now... Was that you?
+15.6-18.6	The Count is a member of the Guild.|We're getting out of here.
