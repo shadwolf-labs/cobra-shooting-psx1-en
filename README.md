@@ -3,6 +3,8 @@
 An English fan translation of *Space Adventure Cobra: The Shooting* (コブラ ザ・シューティング, Takara, 1996,
 SLPS-00312) for the Sony PlayStation, by **shadwolf-labs**.
 
+**Also known as:** Cobra: The Shooting. **Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0** (23 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
